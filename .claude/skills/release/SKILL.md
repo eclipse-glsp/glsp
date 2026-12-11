@@ -50,7 +50,7 @@ Find the phase from GitHub, act, and loop until the repo is done. `<version>` is
 | **publishing** | `gh run list --repo <slug> --event push --branch v<version>`: the runs the tag started | Red runs: Failures |
 | **published** | All of these runs are green | `glsp prepare next`, then ask the committer to merge the `nightly-*` PR |
 
-The repo is done when its `nightly-*` PR is merged. Report the GitHub release, the publishing runs and the switch PR.
+The repo is done when its `nightly-*` PR is merged. Report the GitHub release, the publishing runs and the switch PR. Once `glsp-server` or `glsp-eclipse-integration` is published, offer its javax release of the same version with the [javax-release skill](../javax-release/SKILL.md).
 
 - Run `prepare` in the background: it builds the repo. `tag` signs with the user's key and can prompt for its passphrase in the foreground; tell the user before you run it. `tag` skips what already exists, so rerun it after any failure. If `prepare` fails after pushing `release-v<version>` (or `nightly-*`), delete that remote branch before you rerun it.
 - To wait, run a watcher in the background and come back when it exits: `gh pr checks <n> --repo <slug> --watch`, `gh run watch <id> --repo <slug>`, or for a merge `until [ "$(gh pr view <n> --repo <slug> --json state -q .state)" = MERGED ]; do sleep 60; done`.
