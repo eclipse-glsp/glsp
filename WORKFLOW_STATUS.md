@@ -1,6 +1,6 @@
 # Eclipse GLSP Workflow Status
 
-> Badges are live — workflow list auto-generated on 2026-11-29.
+> Badges are live — workflow list auto-generated on 2026-12-20.
 > [Regenerate](https://github.com/eclipse-glsp/glsp/actions/workflows/workflow-badges.yml)
 
 ## [glsp](https://github.com/eclipse-glsp/glsp)
@@ -15,7 +15,9 @@
 
 ## [glsp-core](https://github.com/eclipse-glsp/glsp-core)
 
-[![CI](https://github.com/eclipse-glsp/glsp-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/ci.yml) [![CodeQL](https://github.com/eclipse-glsp/glsp-core/actions/workflows/codeql-analysis.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/codeql-analysis.yml) [![Main Deploy](https://github.com/eclipse-glsp/glsp-core/actions/workflows/main-deploy.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/main-deploy.yml) [![PR Preview Deploy](https://github.com/eclipse-glsp/glsp-core/actions/workflows/pr-preview-deploy.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/pr-preview-deploy.yml) [![Publish to NPM](https://github.com/eclipse-glsp/glsp-core/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/publish.yml)
+[![CI](https://github.com/eclipse-glsp/glsp-core/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/ci.yml) [![CodeQL](https://github.com/eclipse-glsp/glsp-core/actions/workflows/codeql-analysis.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/codeql-analysis.yml) [![Main Deploy](https://github.com/eclipse-glsp/glsp-core/actions/workflows/main-deploy.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/main-deploy.yml) [![PR Preview Deploy](https://github.com/eclipse-glsp/glsp-core/actions/workflows/pr-preview-deploy.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/pr-preview-deploy.yml) [![PR Preview Remove](https://github.com/eclipse-glsp/glsp-core/actions/workflows/pr-preview-remove.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/pr-preview-remove.yml)
+
+[![Publish to NPM](https://github.com/eclipse-glsp/glsp-core/actions/workflows/publish.yml/badge.svg?branch=main)](https://github.com/eclipse-glsp/glsp-core/actions/workflows/publish.yml)
 
 ## [glsp-eclipse-integration](https://github.com/eclipse-glsp/glsp-eclipse-integration)
 
@@ -39,7 +41,7 @@
 
 [![CI](https://github.com/eclipse-glsp/glsp-server/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/eclipse-glsp/glsp-server/actions/workflows/ci.yml) [![CodeQL](https://github.com/eclipse-glsp/glsp-server/actions/workflows/codeql-analysis.yml/badge.svg?branch=master)](https://github.com/eclipse-glsp/glsp-server/actions/workflows/codeql-analysis.yml) [![Deploy](https://github.com/eclipse-glsp/glsp-server/actions/workflows/deploy.yml/badge.svg?branch=master)](https://github.com/eclipse-glsp/glsp-server/actions/workflows/deploy.yml) [![E2E](https://github.com/eclipse-glsp/glsp-server/actions/workflows/e2e.yml/badge.svg?branch=master)](https://github.com/eclipse-glsp/glsp-server/actions/workflows/e2e.yml) [![Prepare Release](https://github.com/eclipse-glsp/glsp-server/actions/workflows/prepare-release.yml/badge.svg?branch=master)](https://github.com/eclipse-glsp/glsp-server/actions/workflows/prepare-release.yml)
 
-[![Copilot](https://github.com/eclipse-glsp/glsp-server/actions/workflows/copilot-pull-request-reviewer/badge.svg?branch=master)](https://github.com/eclipse-glsp/glsp-server/actions/workflows/copilot-pull-request-reviewer)
+[![Release](https://github.com/eclipse-glsp/glsp-server/actions/workflows/release.yml/badge.svg?branch=master)](https://github.com/eclipse-glsp/glsp-server/actions/workflows/release.yml) [![Copilot](https://github.com/eclipse-glsp/glsp-server/actions/workflows/copilot-pull-request-reviewer/badge.svg?branch=master)](https://github.com/eclipse-glsp/glsp-server/actions/workflows/copilot-pull-request-reviewer)
 
 ## [glsp-server-node](https://github.com/eclipse-glsp/glsp-server-node)
 
